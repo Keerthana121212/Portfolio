@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Keerthana K T | Data Science Portfolio</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+/* ---------------- GLOBAL ---------------- */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background: linear-gradient(135deg, #0f172a, #111827);
+    color: #e5e7eb;
+}
+
+/* Background Glow */
+body::before{
+    content:'';
+    position:fixed;
+    width:600px;
+    height:600px;
+    background: radial-gradient(circle, rgba(59,130,246,0.2), transparent);
+    top:-200px;
+    left:-200px;
+    z-index:-1;
+}
+
+body::after{
+    content:'';
+    position:fixed;
+    width:500px;
+    height:500px;
+    background: radial-gradient(circle, rgba(147,51,234,0.2), transparent);
+    bottom:-200px;
+    right:-200px;
+    z-index:-1;
+}
+
+/* ---------------- NAVBAR ---------------- */
+
+nav{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 10%;
+    background: rgba(255,255,255,0.03);
+    backdrop-filter: blur(10px);
+    position:fixed;
+    width:100%;
+    top:0;
+}
+
+nav h1{
+    font-size:22px;
+    font-weight:600;
+    color:#3b82f6;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#e5e7eb;
+    font-size:14px;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#3b82f6;
+}
+
+/* ---------------- HERO ---------------- */
+
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:0 10%;
+}
+
+.hero-text{
+    max-width:600px;
+}
+
+.hero-text h2{
+    font-size:48px;
+    font-weight:700;
+}
+
+.hero-text h2 span{
+    color:#3b82f6;
+}
+
+.hero-text p{
+    margin-top:20px;
+    font-size:18px;
+    color:#9ca3af;
+}
+
+.hero button{
+    margin-top:30px;
+    padding:12px 25px;
+    border:none;
+    background:#3b82f6;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.hero button:hover{
+    background:#2563eb;
+}
+
+/* ---------------- SECTIONS ---------------- */
+
+section{
+    padding:120px 10%;
+}
+
+section h3{
+    font-size:32px;
+    margin-bottom:50px;
+    border-left:4px solid #3b82f6;
+    padding-left:15px;
+}
+
+/* ---------------- CARDS ---------------- */
+
+.card-container{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap:30px;
+}
+
+.card{
+    background: rgba(255,255,255,0.05);
+    padding:30px;
+    border-radius:15px;
+    backdrop-filter:blur(10px);
+    transition:0.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 20px 40px rgba(0,0,0,0.4);
+}
+
+.card h4{
+    margin-bottom:15px;
+    color:#3b82f6;
+}
+
+/* ---------------- SKILLS ---------------- */
+
+.skill{
+    margin-bottom:25px;
+}
+
+.skill span{
+    display:block;
+    margin-bottom:8px;
+}
+
+.progress{
+    background:#1f2937;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.progress-bar{
+    height:8px;
+    background:#3b82f6;
+    width:0;
+    animation: load 2s forwards;
+}
+
+@keyframes load{
+    100%{ width:80%; }
+}
+
+/* ---------------- FOOTER ---------------- */
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#0f172a;
+    color:#9ca3af;
+}
+
+/* ---------------- RESPONSIVE ---------------- */
+
+@media(max-width:768px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        justify-content:center;
+    }
+}
+
+</style>
+</head>
+<body>
+
+<nav>
+    <h1>Keerthana</h1>
+    <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<div class="hero">
+    <div class="hero-text">
+        <h2>Hello, I'm <span>Keerthana K T</span></h2>
+        <p>Computer Science Engineer | Aspiring Data Scientist | AI & Machine Learning Enthusiast</p>
+        <button onclick="location.href='#projects'">View My Work</button>
+    </div>
+</div>
+
+<section id="about">
+    <h3>About Me</h3>
+    <div class="card">
+        <p>
+        BE in Computer Science & Engineering (CGPA 8.96).  
+        Passionate about Data Science, AI and building intelligent systems.  
+        Currently working on CNN-based silkworm disease detection project.
+        </p>
+    </div>
+</section>
+
+<section id="projects">
+    <h3>Projects Dashboard</h3>
+    <div class="card-container">
+        <div class="card">
+            <h4>Smart Sericulture</h4>
+            <p>CNN-based disease detection in silkworms using Python, JavaScript and MySQL.</p>
+        </div>
+        <div class="card">
+            <h4>Event Management System</h4>
+            <p>C++ based event booking and management application.</p>
+        </div>
+        <div class="card">
+            <h4>Social Media DBMS</h4>
+            <p>Profile-based connection system using PHP, MySQL, HTML & CSS.</p>
+        </div>
+    </div>
+</section>
+
+<section id="skills">
+    <h3>Technical Skills</h3>
+
+    <div class="skill">
+        <span>Python</span>
+        <div class="progress"><div class="progress-bar"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>Machine Learning</span>
+        <div class="progress"><div class="progress-bar"></div></div>
+    </div>
+
+    <div class="skill">
+        <span>MySQL</span>
+        <div class="progress"><div class="progress-bar"></div></div>
+    </div>
+
+</section>
+
+<section id="contact">
+    <h3>Contact</h3>
+    <div class="card">
+        <p>Email: keerthanakt1216@gmail.com</p>
+        <p>Phone: +91 7259472543</p>
+        <p>Location: Mysore, India</p>
+    </div>
+</section>
+
+<footer>
+    © 2026 Keerthana K T | Designed Professionally
+</footer>
+
+</body>
+</html>
